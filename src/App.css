@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.site-title {
+  text-decoration: none;
+  font-size: 40px;
+  color: azure;
+}
+
+.header {
+  background-color: cadetblue;
+  display: flex;
+  justify-content: space-evenly;
+  justify-items: center;
+  align-items: center;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  justify-items: center;
+  align-items: center;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: larger;
+}
+
+.nav a:hover {
+  background-color: rgb(135, 135, 135);
+}
+
+.active {
+  background-color: blue;
+  color: white;
+  /* transform: translateY(30px); */
+}
